@@ -274,7 +274,7 @@ README должен описать, где хранить ключ на веб-�
 | Этап 1: способы B, C, D, E (Java, PHP), .NET embedded | проверено (раздел 3) |
 | Этап 1: S11 через Services API | проверено: нужны обратный вызов ключа и параметры `keyholder`, `keyname` |
 | Этап 1: `fdb`, `firebirdsql`, ZTS и постоянные подключения PHP | не сделано |
-| Delphi | не начато: нет компилятора |
+| Delphi | `console-firedac` и модули `common` написаны 03.12.2026, не собраны: нет компилятора Delphi; модули `common` проверены FPC в режиме Delphi. Остальные примеры не начаты |
 | S9 `clientkeygen` и S10 `keychecker` (C++, Free Pascal), разделы руководства о клиентских ключах и `KeyChecker` | готово, проверено на Firebird 5.0 |
 | Java `services-backup`, Lazarus `console-fbintf` и `console-zeos`, GUI-примеры | не начато |
 

@@ -39,6 +39,7 @@
 | [dotnet/ado-pool](dotnet/ado-pool) | C#, ADO.NET | пул подключений и параллельные задачи | D |
 | [dotnet/efcore](dotnet/efcore) | C#, EF Core | ключ из переменной окружения | D |
 | [lazarus/console-sqldb](lazarus/console-sqldb) | Free Pascal, SQLdb | подключение, ошибки ключа, несколько ключей | A |
+| [delphi/console-firedac](delphi/console-firedac) | Delphi, FireDAC | подключение, ошибки ключа, несколько ключей (не собран: нет Delphi) | A |
 | [lazarus/gbak-stdin](lazarus/gbak-stdin) | Free Pascal | резервная копия и восстановление из программы | — |
 | [lazarus/threads-sqldb](lazarus/threads-sqldb) | Free Pascal, SQLdb | потоки | A |
 | [keysource](keysource) | C++, Delphi, Lazarus | библиотека `KeySource` | C |
